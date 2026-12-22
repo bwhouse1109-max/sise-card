@@ -2,18 +2,18 @@
 
 금 시세를 넣으면 **스마트스토어 상품 가격을 시세에 맞춰 바꿔 주는 프로그램**이에요.
 
-## 내려받기 (0.7.0)
+## 내려받기 (0.7.1)
 
 | 컴퓨터 | 파일 |
 |---|---|
-| 윈도우 10·11 (64비트) | [SiseCard-0.7.0-Windows.zip](https://github.com/bwhouse1109-max/sise-card/releases/latest/download/SiseCard-0.7.0-Windows.zip) |
-| 맥 (애플 칩·인텔, macOS 12 이상) | [SiseCard-0.7.0-Mac.zip](https://github.com/bwhouse1109-max/sise-card/releases/latest/download/SiseCard-0.7.0-Mac.zip) |
+| 윈도우 10·11 (64비트) | [SiseCard-Windows.zip](https://github.com/bwhouse1109-max/sise-card/releases/latest/download/SiseCard-Windows.zip) |
+| 맥 (애플 칩·인텔, macOS 12 이상) | [SiseCard-Mac.zip](https://github.com/bwhouse1109-max/sise-card/releases/latest/download/SiseCard-Mac.zip) |
 | 사용 안내서 (PDF) | [SiseCard-Guide.pdf](https://github.com/bwhouse1109-max/sise-card/releases/latest/download/SiseCard-Guide.pdf) |
 
 ## 쓰는 순서
 
 1. 내 컴퓨터에 맞는 파일을 받아 설치해요 (안내서 1단계).
 2. 프로그램을 켜면 나오는 **이 컴퓨터 번호**를 프로그램을 받은 곳에 보내 **구독 키**를 받아요. 키는 그 컴퓨터 1대에서만 써져요.
-3. 안내서대로 스마트스토어를 연결하고, 금 시세를 넣어 가격을 바꿔요.
+3. 안내서대로 스마트스토어를 연결하고, 금 시세를 넣어 가격을 바꿔요. 상품이 많으면 상품마다 순도·무게·공임·마진을 엑셀로 한 번에 넣을 수 있어요.
 
 구독 키 없이는 프로그램을 쓸 수 없어요.
